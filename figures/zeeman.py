@@ -40,7 +40,7 @@ def zeeman_triplet():
     # --- (а) разложение движения электрона
     cm.scheme_axes(a1, (-1.35, 1.35), (-1.15, 1.7))
     cm.arrow(a1, (0.55, -0.55), (0.55, 1.55), color=cm.MUTED, lw=0.9, ms=7)
-    a1.text(0.62, 1.48, r"$\vec H$", fontsize=9, va="top")
+    a1.text(0.62, 1.48, r"$\vec B$", fontsize=9, va="top")
     t = np.linspace(0, 2 * np.pi, 300)
     cx, cy, rx, ry = 0.55, -0.35, 0.8, 0.24
     a1.add_patch(Ellipse((cx, cy), 2 * rx, 2 * ry, fc=cm.BLUE_LIGHT, ec="none", alpha=0.6, zorder=0))
@@ -201,7 +201,7 @@ def zeeman_na():
     for x in (-2, -1, 0, 1, 2):
         a2.plot([x, x], [-0.6, -0.54], color=cm.INK2, lw=0.6)
         a2.text(x, -0.66, f"{x:d}".replace("-", "−"), ha="center", va="top", fontsize=7.5)
-    a2.text(2.12, -0.66, r"$\mu_BH/h$", ha="left", va="top", fontsize=8)
+    a2.text(2.12, -0.66, r"$\mu_BB/h$", ha="left", va="top", fontsize=8)
     save(fig, "zeeman-na")
 
 
@@ -231,15 +231,15 @@ def zeeman_paschen_bach():
     ax.axvline(1, color=cm.MUTED, lw=0.8, ls=(0, (4, 3)))
     ax.set_xlim(0, 3)
     ax.set_ylim(-6.5, 7.5)
-    ax.set_xlabel(r"$\mu_BH/\Delta$")
+    ax.set_xlabel(r"$\mu_BB/\Delta$")
     ax.set_ylabel(r"$E/\Delta$")
     ax.set_yticks([0, 1])
     ax.set_yticklabels(["0", "1"])
     ax.set_xticks([0, 1, 2, 3])
     top = ax.secondary_xaxis("top", functions=(lambda v: v * 36.8, lambda h: h / 36.8))
-    top.set_xlabel("$H$, Тл", fontsize=8)
+    top.set_xlabel("$B$, Тл", fontsize=8)
     top.tick_params(labelsize=7.5)
-    ax.text(0.95, 7.2, r"$\mu_BH = \Delta$", fontsize=7.5, ha="right", va="top")
+    ax.text(0.95, 7.2, r"$\mu_BB = \Delta$", fontsize=7.5, ha="right", va="top")
     ax.text(0.1, 1.13, r"$^{2}P_{3/2}$", fontsize=8, color=cm.INK2, ha="left", va="bottom")
     ax.text(0.1, -0.08, r"$^{2}P_{1/2}$", fontsize=8, color=cm.INK2, ha="left", va="top")
     # асимптотические наклоны

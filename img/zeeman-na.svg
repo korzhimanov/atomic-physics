@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8" standalone="no"?>
 <!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
   "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
-<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="283.514369pt" height="181.728pt" viewBox="0 0 283.514369 181.728" xmlns="http://www.w3.org/2000/svg" version="1.1">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="282.954369pt" height="181.728pt" viewBox="0 0 282.954369 181.728" xmlns="http://www.w3.org/2000/svg" version="1.1">
  <metadata>
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
@@ -16,8 +16,8 @@
  <g id="figure_1">
   <g id="patch_1">
    <path d="M 0 181.728 
-L 283.514369 181.728 
-L 283.514369 0 
+L 282.954369 181.728 
+L 282.954369 0 
 L 0 0 
 z
 " style="fill: #ffffff"/>
@@ -812,7 +812,7 @@ z
     </g>
    </g>
    <g id="text_20">
-    <!-- $\mu_BH/h$ -->
+    <!-- $\mu_BB/h$ -->
     <g transform="translate(256.474369 171.2064) scale(0.08 -0.08)">
      <defs>
       <path id="Cmmi10-b9" d="M 178 -1203 
@@ -920,69 +920,6 @@ Q 2441 4084 2400 3928
 L 2009 2356 
 z
 " transform="scale(0.015625)"/>
-      <path id="Cmmi10-48" d="M 300 0 
-Q 238 0 238 84 
-Q 241 100 250 139 
-Q 259 178 276 201 
-Q 294 225 319 225 
-Q 709 225 863 269 
-Q 947 297 984 441 
-L 1863 3956 
-Q 1875 4019 1875 4044 
-Q 1875 4113 1797 4122 
-Q 1678 4147 1338 4147 
-Q 1275 4147 1275 4231 
-Q 1297 4313 1309 4342 
-Q 1322 4372 1381 4372 
-L 3103 4372 
-Q 3169 4372 3169 4288 
-Q 3166 4272 3156 4234 
-Q 3147 4197 3131 4172 
-Q 3116 4147 3084 4147 
-Q 2694 4147 2541 4103 
-Q 2456 4072 2419 3928 
-L 2034 2388 
-L 3956 2388 
-L 4347 3956 
-Q 4359 4019 4359 4044 
-Q 4359 4113 4281 4122 
-Q 4159 4147 3822 4147 
-Q 3756 4147 3756 4231 
-Q 3778 4313 3790 4342 
-Q 3803 4372 3866 4372 
-L 5588 4372 
-Q 5650 4372 5650 4288 
-Q 5647 4272 5637 4233 
-Q 5628 4194 5611 4170 
-Q 5594 4147 5569 4147 
-Q 5178 4147 5025 4103 
-Q 4941 4075 4903 3928 
-L 4025 416 
-Q 4013 353 4013 325 
-Q 4013 259 4091 250 
-Q 4213 225 4550 225 
-Q 4616 225 4616 141 
-Q 4597 66 4578 33 
-Q 4559 0 4506 0 
-L 2784 0 
-Q 2719 0 2719 84 
-Q 2731 131 2737 153 
-Q 2744 175 2761 200 
-Q 2778 225 2803 225 
-Q 3194 225 3347 269 
-Q 3431 297 3469 441 
-L 3897 2163 
-L 1978 2163 
-L 1544 416 
-Q 1528 338 1528 325 
-Q 1528 259 1606 250 
-Q 1728 225 2069 225 
-Q 2131 225 2131 141 
-Q 2109 56 2095 28 
-Q 2081 0 2022 0 
-L 300 0 
-z
-" transform="scale(0.015625)"/>
       <path id="Cmmi10-68" d="M 341 116 
 Q 341 153 347 172 
 L 1275 3872 
@@ -1035,9 +972,9 @@ z
      </defs>
      <use xlink:href="#Cmmi10-b9"/>
      <use xlink:href="#Cmmi10-42" transform="translate(60.205078 -17.00625) scale(0.7)"/>
-     <use xlink:href="#Cmmi10-48" transform="translate(119.629297 0)"/>
-     <use xlink:href="#Cmmi10-3d" transform="translate(202.734766 0)"/>
-     <use xlink:href="#Cmmi10-68" transform="translate(252.734766 0)"/>
+     <use xlink:href="#Cmmi10-42" transform="translate(119.629297 0)"/>
+     <use xlink:href="#Cmmi10-3d" transform="translate(195.410547 0)"/>
+     <use xlink:href="#Cmmi10-68" transform="translate(245.410547 0)"/>
     </g>
    </g>
   </g>
