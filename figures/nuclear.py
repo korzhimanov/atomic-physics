@@ -18,7 +18,7 @@ def nuclear_density():
     ax.set_xlim(0, 10)
     ax.set_ylim(0, 0.19)
     ax.set_xlabel(r"$r$, фм")
-    ax.set_ylabel(r"$\rho$, фм$^{-3}$")
+    ax.set_ylabel(r"$\rho_N$, фм$^{-3}$")
     ax.set_yticks([0, 0.05, 0.10, 0.15])
     ax.legend(loc="upper right")
     ax.text(0.5, 0.10, r"$\rho_0\approx 0{,}16$ фм$^{-3}$", fontsize=8)

@@ -55,8 +55,10 @@ def feynman_diagrams():
     fermion(ax, (-1.1, 0.35), (0, 0), label=r"$e^-$", at_start=True)
     fermion(ax, (-1.1, -0.35), (0, 0), direction=-1, label=r"$e^+$",
             at_start=True)
-    wavy(ax, (0, 0), (1.1, 0))
-    ax.text(1.12, 0.05, r"$\gamma$", fontsize=7, va="bottom")
+    wavy(ax, (0, 0), (1.1, 0.35))
+    wavy(ax, (0, 0), (1.1, -0.35))
+    ax.text(1.12, 0.40, r"$\gamma$", fontsize=7, va="bottom")
+    ax.text(1.12, -0.40, r"$\gamma$", fontsize=7, va="top")
     ax.text(-1.2, 0.68, "б", fontsize=10, va="top")
 
     ax = axes[1, 0]
@@ -191,7 +193,7 @@ def standard_model():
 
     leptons = [
         [(r"$e$", "0,511 МэВ"), (r"$\mu$", "105,7 МэВ"), (r"$\tau$", "1777 МэВ")],
-        [(r"$\nu_e$", "<0,8 эВ"), (r"$\nu_\mu$", "<0,8 эВ"), (r"$\nu_\tau$", "<0,8 эВ")],
+        [(r"$\nu_e$", "<0,45 эВ"), (r"$\nu_\mu$", "<0,45 эВ"), (r"$\nu_\tau$", "<0,45 эВ")],
     ]
     for row, y in zip(leptons, (3.65, 2.70)):
         for x, (name, mass) in zip(xs, row):

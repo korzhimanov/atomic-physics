@@ -133,7 +133,7 @@ def bloch_dispersion():
     ax1.set_ylim(0, 5.9)
     ax1.set_xticks([-2 * kb, 0, 2 * kb], [r"$-\frac{2\pi}{a}$", "0", r"$\frac{2\pi}{a}$"])
     ax1.set_yticks([])
-    ax1.set_xlabel(r"$k$")
+    ax1.set_xlabel(r"$q$")
     ax1.set_ylabel(r"$\varepsilon$")
     ax1.text(0.03, 0.94, "а", transform=ax1.transAxes, fontsize=10, va="top")
 
@@ -152,7 +152,7 @@ def bloch_dispersion():
     ax2.set_ylim(0, 5.9)
     ax2.set_xticks([-kb, 0, kb], [r"$-\frac{\pi}{a}$", "0", r"$\frac{\pi}{a}$"])
     ax2.set_yticks([])
-    ax2.set_xlabel(r"$k$")
+    ax2.set_xlabel(r"$q$")
     ax2.set_ylabel(r"$\varepsilon$")
     ax2.text(0.03, 0.94, "б", transform=ax2.transAxes, fontsize=10, va="top")
     fig.tight_layout(w_pad=1.6)
