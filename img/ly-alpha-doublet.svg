@@ -380,9 +380,26 @@ z
     </g>
    </g>
    <g id="text_4">
-    <!-- $\nu_2$ -->
+    <!-- $\tilde\nu_2$ -->
     <g style="fill: #6250d6" transform="translate(71.899472 68.372349) scale(0.085 -0.085)">
      <defs>
+      <path id="Cmr10-7e" d="M 531 3769 
+L 716 3988 
+Q 966 4275 1216 4275 
+Q 1338 4275 1483 4203 
+Q 1628 4131 1773 4059 
+Q 1919 3988 2041 3988 
+Q 2297 3988 2534 4275 
+L 2663 4166 
+L 2478 3950 
+Q 2225 3659 1978 3659 
+Q 1856 3659 1711 3732 
+Q 1566 3806 1420 3878 
+Q 1275 3950 1153 3950 
+Q 897 3950 659 3659 
+L 531 3769 
+z
+" transform="scale(0.015625)"/>
       <path id="Cmmi10-ba" d="M 403 0 
 Q 325 0 325 84 
 L 872 2259 
@@ -412,15 +429,17 @@ L 403 0
 z
 " transform="scale(0.015625)"/>
      </defs>
-     <use xlink:href="#Cmmi10-ba" transform="translate(0 0.8125)"/>
-     <use xlink:href="#Cmr10-32" transform="translate(49.414062 -16.19375) scale(0.7)"/>
+     <use xlink:href="#Cmr10-7e" transform="translate(4.578125 0.203125)"/>
+     <use xlink:href="#Cmmi10-ba" transform="translate(0 0.6875)"/>
+     <use xlink:href="#Cmr10-32" transform="translate(53.878203 -16.31875) scale(0.7)"/>
     </g>
    </g>
    <g id="text_5">
-    <!-- $\nu_1$ -->
+    <!-- $\tilde\nu_1$ -->
     <g style="fill: #6250d6" transform="translate(90.850415 80.537469) scale(0.085 -0.085)">
-     <use xlink:href="#Cmmi10-ba" transform="translate(0 0.8125)"/>
-     <use xlink:href="#Cmr10-31" transform="translate(49.414062 -16.19375) scale(0.7)"/>
+     <use xlink:href="#Cmr10-7e" transform="translate(4.578125 0.203125)"/>
+     <use xlink:href="#Cmmi10-ba" transform="translate(0 0.6875)"/>
+     <use xlink:href="#Cmr10-31" transform="translate(53.878203 -16.31875) scale(0.7)"/>
     </g>
    </g>
    <g id="text_6">

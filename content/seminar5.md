@@ -17,13 +17,13 @@ $$
 $$
 Здесь $q=2m_eZe^2/\hbar^2$, а
 $$
-r_B = \frac{\hbar^2}{m_ee^2} = \text{0,529 \AA}
+r_B = \frac{\hbar^2}{m_ee^2} = 0{,}529\ \text{Å}
 $$
 — боровский радиус. Энергия состояния зависит только от главного квантового числа:
 $$
 E_n = -\frac{m_eZ^2e^4}{2\hbar^2n^2} = -\frac{Z^2e^2}{2r_Bn^2}.
 $$
-Радиальная часть волновой функции $u_{nl}(r)$ представляет собой полином степени $n$, начинающийся со степени $l+1$:
+Входящая в радиальную часть функция $u_{nl}(r)$ представляет собой полином степени $n$, начинающийся с члена степени $l+1$:
 $$
 u_{nl}(r) = r^{l+1}\sum_{\alpha=0}^{n-l-1} a_{\alpha+l+1}r^\alpha.
 $$
@@ -35,7 +35,7 @@ $$
 
 При вычислении средних значений часто используется интеграл:
 $$
-\int\limits_0^\infty r^ne^{-\alpha r}dr = \frac{n!}{\alpha^{n+1}}.
+\int\limits_0^\infty r^ke^{-br}dr = \frac{k!}{b^{k+1}}.
 $$
 
 ## Задача 1
@@ -65,7 +65,7 @@ $$
 $$
 \frac{d\rho}{dr} = 4\pi a_1^2\left(2r - \frac{2r^2}{r_B}\right)e^{-2r/r_B} = 0,
 $$
-откуда
+Отбрасывая корень $r=0$, в котором $\rho=0$, получаем:
 $$
 r_{\max} = r_B.
 $$
@@ -81,7 +81,7 @@ $$
 $$
 \left\langle\frac{1}{r}\right\rangle = \int\limits_0^\infty \frac{1}{r}\rho(r)dr = 4\pi a_1^2\int\limits_0^\infty re^{-2r/r_B}dr = 4\pi a_1^2\frac{1}{(2/r_B)^2} = \frac{1}{r_B}.
 $$
-Этот результат нам понадобится в следующей задаче. Численно $r_{\max} = \text{0,529 \AA}$, $\langle r\rangle = \text{0,794 \AA}$.
+Этот результат нам понадобится в следующей задаче. Численно $r_{\max} = 0{,}529\ \text{Å}$, $\langle r\rangle = 0{,}794\ \text{Å}$.
 
 ![Радиальная плотность вероятности $\rho(r)$ для основного состояния атома водорода. Максимум распределения приходится на $r = r_B$, а среднее расстояние $\langle r\rangle = 3r_B/2$ больше наиболее вероятного из-за асимметрии кривой.](img/hydrogen-1s-density.svg){width=69%}
 
@@ -95,11 +95,11 @@ $$
 $$
 Кинетическая энергия выражается через оператор импульса:
 $$
-\hat E_k = \frac{\hat p^2}{2m_e} = -\frac{\hbar^2}{2m_e}\Delta.
+\hat T = \frac{\hat p^2}{2m_e} = -\frac{\hbar^2}{2m_e}\Delta.
 $$
 Поскольку $\hbar^2/m_e = e^2r_B$, этот оператор удобно записать в виде:
 $$
-\hat E_k = -\frac{e^2r_B}{2}\Delta.
+\hat T = -\frac{e^2r_B}{2}\Delta.
 $$
 Для сферически симметричной функции оператор Лапласа сводится к радиальной части:
 $$
@@ -111,25 +111,31 @@ $$
 $$
 Тогда
 $$
-\langle E_k\rangle = -\frac{e^2r_B}{2}\int\psi^*\Delta\psi\,dV = -\frac{e^2r_B}{2}\left(\frac{1}{r_B^2}\int\rho\,dr - \frac{2}{r_B}\int\frac{1}{r}\rho\,dr\right).
+\langle T\rangle = -\frac{e^2r_B}{2}\int\psi^*\Delta\psi\,dV = -\frac{e^2r_B}{2}\left(\frac{1}{r_B^2}\int\rho\,dr - \frac{2}{r_B}\int\frac{1}{r}\rho\,dr\right).
 $$
 Используя условие нормировки и найденное выше $\langle 1/r\rangle = 1/r_B$, находим:
 $$
-\langle E_k\rangle = -\frac{e^2r_B}{2}\left(\frac{1}{r_B^2} - \frac{2}{r_B^2}\right) = \frac{e^2}{2r_B}.
+\langle T\rangle = -\frac{e^2r_B}{2}\left(\frac{1}{r_B^2} - \frac{2}{r_B^2}\right) = \frac{e^2}{2r_B}.
 $$
 
 Полная энергия:
 $$
-\langle E\rangle = \langle E_k\rangle + \langle U\rangle = \frac{e^2}{2r_B} - \frac{e^2}{r_B} = -\frac{e^2}{2r_B} = -13{,}6\ \text{эВ},
+\langle E\rangle = \langle T\rangle + \langle U\rangle = \frac{e^2}{2r_B} - \frac{e^2}{r_B} = -\frac{e^2}{2r_B} = -13{,}6\ \text{эВ},
 $$
 что совпадает с $E_1$ из формулы для энергии стационарных состояний.
 
 Полученные соотношения
 $$
-\langle E_k\rangle = \frac{e^2}{2r_B} = 13{,}6\ \text{эВ}, \qquad \langle U\rangle = -\frac{e^2}{r_B} = -27{,}2\ \text{эВ} = -2\langle E_k\rangle
+\langle T\rangle = \frac{e^2}{2r_B} = 13{,}6\ \text{эВ}, \qquad \langle U\rangle = -\frac{e^2}{r_B} = -27{,}2\ \text{эВ} = -2\langle T\rangle
 $$
-являются частным случаем теоремы вириала: для кулоновского потенциала в любом стационарном состоянии $2\langle E_k\rangle + \langle U\rangle = 0$, то есть $\langle E_k\rangle = -\langle E\rangle = -\langle U\rangle/2$.
+являются частным случаем теоремы вириала: для кулоновского потенциала в любом стационарном состоянии $2\langle T\rangle + \langle U\rangle = 0$, то есть $\langle T\rangle = -\langle E\rangle = -\langle U\rangle/2$.
 
 ## Дома
 
-Иродов: 5.143, 5.144, 5.147, 5.149 (***) — издание 2004 г.; 6.96 — издание 1988 г.; 6.91 — издание 1979 г.
+| Издание задачника Иродова | Задачи |
+|:---|:---|
+| 2004 г. | 5.143, 5.144, 5.147, 5.149 (***) |
+| 1988 г. | 6.96 |
+| 1979 г. | 6.91 |
+
+Нумерация задач в разных изданиях задачника не совпадает, поэтому для изданий 1988 и 1979 гг. в конспекте указано только по одной задаче; пометка (***) относится к задаче 5.149.

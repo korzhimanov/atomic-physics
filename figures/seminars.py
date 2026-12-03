@@ -114,8 +114,8 @@ def ly_alpha_doublet():
     # разрешённые переходы
     cm.arrow(ax, (1.35, 2.15), (1.35, 0.0), color=cm.C_PHOTON, lw=1.0, ms=7)
     cm.arrow(ax, (1.85, 1.45), (1.85, 0.0), color=cm.C_PHOTON, lw=1.0, ms=7)
-    ax.text(1.44, 1.02, r"$\nu_2$", fontsize=8.5, color=cm.C_PHOTON, va="center")
-    ax.text(1.94, 0.70, r"$\nu_1$", fontsize=8.5, color=cm.C_PHOTON, va="center")
+    ax.text(1.44, 1.02, r"$\tilde\nu_2$", fontsize=8.5, color=cm.C_PHOTON, va="center")
+    ax.text(1.94, 0.70, r"$\tilde\nu_1$", fontsize=8.5, color=cm.C_PHOTON, va="center")
     # запрещённый переход
     ax.plot([2.5, 2.5], [1.45, 0.0], color=cm.MUTED, lw=0.8, ls=(0, (3, 2)))
     ax.plot([2.44, 2.56], [0.79, 0.65], color=cm.MUTED, lw=0.8)
@@ -127,29 +127,34 @@ def ly_alpha_doublet():
     cm.save(fig, "ly-alpha-doublet")
 
 
-def zeeman_septet():
-    """Семинар 6: семь компонент зеемановского расщепления ³D₁ → ³P₁."""
+def zeeman_d1_p1():
+    """Семинар 6: шесть компонент зеемановского расщепления ³D₁ → ³P₁."""
     fig, ax = cm.subplots(width=3.8, height=2.2)
-    shifts = [-1.5, -1, -0.5, 0, 0.5, 1, 1.5]
-    labels = [r"$\sigma^-$", r"$\pi$", r"$\sigma^-$", r"$\pi$",
+    shifts = [-1.5, -1, -0.5, 0.5, 1, 1.5]
+    labels = [r"$\sigma^-$", r"$\pi$", r"$\sigma^-$",
               r"$\sigma^+$", r"$\pi$", r"$\sigma^+$"]
-    colors = [cm.BLUE, cm.ORANGE, cm.BLUE, cm.ORANGE, cm.BLUE, cm.ORANGE, cm.BLUE]
+    colors = [cm.BLUE, cm.ORANGE, cm.BLUE, cm.BLUE, cm.ORANGE, cm.BLUE]
     for x, lab, col in zip(shifts, labels, colors):
         ax.plot([x, x], [0, 1], color=col, lw=1.7, solid_capstyle="butt")
         ax.text(x, 1.07, lab, ha="center", va="bottom", fontsize=8.5, color=col)
-    ax.annotate("", xy=(0.0, 1.35), xytext=(0.5, 1.35),
+    # в центре — промежуток ω_L, на краю — расстояние ω_L/2
+    ax.annotate("", xy=(-0.5, 1.33), xytext=(0.5, 1.33),
                 arrowprops=dict(arrowstyle="<|-|>", color=cm.INK2, lw=0.8,
                                 mutation_scale=6))
-    ax.text(0.25, 1.40, r"$\Omega/2$", ha="center", va="bottom", fontsize=8)
+    ax.text(0.0, 1.38, r"$\omega_L$", ha="center", va="bottom", fontsize=8)
+    ax.annotate("", xy=(1.0, 1.33), xytext=(1.5, 1.33),
+                arrowprops=dict(arrowstyle="<|-|>", color=cm.INK2, lw=0.8,
+                                mutation_scale=6))
+    ax.text(1.25, 1.38, r"$\omega_L/2$", ha="center", va="bottom", fontsize=8)
     ax.set_xlim(-1.9, 1.9)
     ax.set_ylim(-0.25, 1.62)
     ax.set_yticks([])
     ax.spines["left"].set_visible(False)
     ax.set_xticks(shifts)
-    ax.set_xticklabels([r"$-\frac{3}{2}$", r"$-1$", r"$-\frac{1}{2}$", r"$0$",
+    ax.set_xticklabels([r"$-\frac{3}{2}$", r"$-1$", r"$-\frac{1}{2}$",
                         r"$\frac{1}{2}$", r"$1$", r"$\frac{3}{2}$"])
-    ax.set_xlabel(r"сдвиг частоты, $\Omega$")
-    cm.save(fig, "zeeman-septet")
+    ax.set_xlabel(r"сдвиг частоты, $\omega_L$")
+    cm.save(fig, "zeeman-d1-p1")
 
 
 if __name__ == "__main__":
@@ -157,4 +162,4 @@ if __name__ == "__main__":
     spherical_well()
     hydrogen_1s_density()
     ly_alpha_doublet()
-    zeeman_septet()
+    zeeman_d1_p1()
